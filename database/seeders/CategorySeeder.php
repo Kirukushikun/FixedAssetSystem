@@ -31,6 +31,8 @@ class CategorySeeder extends Seeder
                     'Desktop', 'Laptop', 'Server', 'Tablet', 'All-in-One PC', 'Router', 'Switch',
                     'Firewall', 'Access Point', 'CCTV Camera', 'Monitor', 'Photocopier', 'Scanner',
                     'Printer', 'UPS', 'Biometric Devices', 'Modem', 'Keyboard', 'AVR', 'Camera',
+                    // Added for the Dec 2026 asset re-migration (Version 2 lists)
+                    'CPU', 'Ethernet Converter', 'NVR',
                 ]),
             ],
             'Software & Apps' => [
@@ -61,6 +63,9 @@ class CategorySeeder extends Seeder
                 'subcategories' => $nonIt([
                     'Table', 'Chair', 'Conference Table', 'Filing Cabinet', 'Bookshelf', 'Whiteboard',
                     'Partition', 'Bedroom Equipment', 'Storage', 'Other Furniture',
+                    // Added for the Dec 2026 asset re-migration (Version 2 lists)
+                    'Aquarium', 'Display Stand', 'Lectern', 'Locker Cabinet', 'Podium',
+                    'Stainless Sink', 'UV Box',
                 ]),
             ],
             'Office Equipment' => [
@@ -68,6 +73,10 @@ class CategorySeeder extends Seeder
                 'icon' => 'projector',
                 'subcategories' => $nonIt([
                     'Office Machine', 'Other Office Equipment',
+                    // Added for the Dec 2026 asset re-migration (Version 2 lists)
+                    'Bill Counter', 'Burglar Alarm System', 'Cash Box', 'Coffee Maker',
+                    'Label Writer', 'Laminating Machine', 'Lavatory', 'Money Detector',
+                    'Shredder Machine', 'TV Plus', 'Vault', 'Videoke Machine',
                 ]),
             ],
             'Appliances' => [
@@ -90,6 +99,8 @@ class CategorySeeder extends Seeder
                 'icon' => 'vehicle',
                 'subcategories' => $nonIt([
                     'Motorcycle', 'Service Vehicle', 'Delivery Truck', 'Utility Vehicle', 'Forklift',
+                    // Added for the Dec 2026 asset re-migration (Version 2 lists)
+                    'Backhoe', 'Bicycle', 'Boom Truck', 'Dump Truck', 'Payloader', 'Pison', 'Truck',
                 ]),
             ],
             'Machinery & Equipment' => [
@@ -98,6 +109,8 @@ class CategorySeeder extends Seeder
                 'subcategories' => $nonIt([
                     'Generator', 'Air Compressor', 'Water Pump', 'Welding Machine',
                     'Feedmill Equipment', 'Biogas Equipment',
+                    // Added for the Dec 2026 asset re-migration (Version 2 lists)
+                    'Farm Duty',
                 ]),
             ],
             'Farm Equipment' => [
@@ -108,6 +121,26 @@ class CategorySeeder extends Seeder
                     'Submersible Pump', 'Wet-stand Pipe', 'Industrial Fan', 'Hatcher Equipment', 'Silo',
                     'Control Panel', 'Laboratory Equipment', 'Heating & Cooling Equipment', 'Tank',
                     'Other Farm Equipment',
+                    // Added for the Dec 2026 asset re-migration (Version 2 lists)
+                    'Aeromotor', 'Analytical Balance', 'Auger Spiral', 'Automatic Circuit Recloser',
+                    'Automatic Voltage Regulator', 'Battery Charger', 'Bender Machine', 'Buggy',
+                    'Burner', 'Castration stand', 'Chick Dresser', 'Chlorinator',
+                    'Concrete Cooling Tower', 'Container Van', 'Control System', 'CPCR Device',
+                    'Crane', 'Diesel Dispenser', 'Driving Board', 'Ear Tagger', 'Egg Conveyor',
+                    'Egg Grading Machine', 'Egg Washing Machine', 'Egg Way Machine',
+                    'Elisa Microplate Reader', 'Emergency Light', 'Feed Hopper', 'Fumigation',
+                    'G.I Wire Stretching Machine', 'Grass Cutter', 'Grinder', 'Heater',
+                    'Heating Pan', 'High Precision Anemometer', 'Hog Tattoo Marking Stamp',
+                    'Infrared Thermometer', 'Light Trap', 'Manure Conveyor', 'Meat Cutter',
+                    'Micro Crane Scale', 'Microscope', 'Microtracer Device',
+                    'Moisturizing Analyzer', 'Motor', 'Multi Media Filter',
+                    'Multi-Function Indicator', 'Paddle Wheel', 'Photometer', 'Pipe Threaded Rigid',
+                    'Press Drill Machine', 'Pressure Washer', 'Push Cart', 'Ring Blower', 'Sealer',
+                    'Sewing Machine', 'Steel Plate', 'Sterilizer', 'Tail Cutter',
+                    'Temperature Calibrator', 'Thermal Camera', 'Thermal Scanner', 'Thermo Scan',
+                    'TM99A Thermistor Temperature', 'Transit Level', 'Trolley',
+                    'Ultrasound Machine', 'Ultrasound Probe', 'Vacuum', 'Vise Bench Table',
+                    'Wall Thermometer', 'Water Bath', 'Weather Meter', 'Weighing Indicator',
                 ]),
             ],
             'Tools & Safety' => [
@@ -122,6 +155,8 @@ class CategorySeeder extends Seeder
                 'icon' => 'land',
                 'subcategories' => $nonIt([
                     'Land', 'Road/Pavement', 'Drainage', 'Fencing', 'Land Improvements',
+                    // Added for the Dec 2026 asset re-migration (Version 2 lists)
+                    'Aeration Pond', 'Clarifying Lagoon', 'Fire Hydrant',
                 ]),
             ],
             'Buildings & Structures' => [
@@ -130,6 +165,8 @@ class CategorySeeder extends Seeder
                 'subcategories' => $nonIt([
                     'Office Building', 'Warehouse', 'Staff Housing', 'Swine House', 'Poultry House',
                     'Feed Mill', 'Biogas Plant', 'Hatchery Building', 'Other Building',
+                    // Added for the Dec 2026 asset re-migration (Version 2 lists)
+                    'Gazebo', 'Power House Building', 'Store Building', 'Vehicle Spray Building',
                 ]),
             ],
         ];
